@@ -355,10 +355,10 @@ const Index = () => {
               {/* Selected Experience */}
               <div className="grid gap-4 md:grid-cols-2">
                 <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
-                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Founder – NayaMarg</h3>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Automation &amp; n8n Expert</h3>
                   <p className="mt-2 text-xs text-muted-foreground md:text-sm">
-                    Designing and scaling NayaMarg, an AI-powered workforce platform for India&apos;s blue-collar and semi-skilled
-                    workers—owning product, architecture, and execution to turn a mission into a working system.
+                    Design and ship end-to-end automation systems using n8n—connecting tools, building resilient
+                    workflows, and adding intelligence layers so products scale without adding operational chaos.
                   </p>
                 </article>
                 <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
