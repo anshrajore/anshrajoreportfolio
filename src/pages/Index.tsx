@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
+import { Github, Instagram, Linkedin } from "lucide-react";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
 
 const Index = () => {
@@ -76,7 +77,7 @@ const Index = () => {
                 Intro
               </a>
               <a href="#about" className="transition-colors hover:text-foreground">
-                About
+                Core Expertise
               </a>
               <a href="#projects" className="transition-colors hover:text-foreground">
                 Projects
@@ -90,9 +91,32 @@ const Index = () => {
               <a href="#projects" className="text-sm font-medium text-muted-foreground md:hidden">
                 Work
               </a>
-              <Button asChild variant="outline" size="sm" className="hidden md:inline-flex">
-                <a href="#contact">Let&apos;s talk</a>
-              </Button>
+              <div className="hidden items-center gap-3 md:flex">
+                <a
+                  href="#contact"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin className="h-4 w-4" />
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  aria-label="GitHub"
+                >
+                  <Github className="h-4 w-4" />
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  aria-label="Instagram"
+                >
+                  <Instagram className="h-4 w-4" />
+                </a>
+                <Button asChild variant="outline" size="sm">
+                  <a href="#contact">Let&apos;s talk</a>
+                </Button>
+              </div>
             </div>
           </div>
         </header>
@@ -134,10 +158,18 @@ const Index = () => {
             <h2 id="intro-heading" className="text-lg font-semibold tracking-tight md:text-xl">
               Intro
             </h2>
-            <p className="max-w-2xl text-sm text-muted-foreground md:text-base">
-              I specialize in crafting immersive interfaces, smooth interactions, and reliable frontends using
-              TypeScript, React, and modern tooling. I love turning complex problems into simple, elegant experiences.
-            </p>
+            <div className="space-y-3 text-sm text-muted-foreground md:text-base">
+              <p className="max-w-2xl">
+                I am a Software Engineer with hands-on experience in full-stack development, artificial intelligence,
+                and product-driven engineering. My work spans building scalable systems, intelligent automation, and
+                user-focused digital products. I combine strong technical execution with a deep understanding of
+                product thinking, allowing me to create solutions that are both functional and impactful.
+              </p>
+              <p className="max-w-2xl">
+                I thrive in fast-paced environments, enjoy ownership-driven roles, and consistently aim to build
+                technology that delivers real-world value.
+              </p>
+            </div>
           </section>
 
           {/* About */}
@@ -148,22 +180,38 @@ const Index = () => {
           >
             <div className="space-y-2">
               <h2 id="about-heading" className="text-lg font-semibold tracking-tight md:text-xl">
-                About
+                Core Expertise
               </h2>
               <p className="max-w-2xl text-sm text-muted-foreground md:text-base">
-                With a strong foundation in software engineering and a passion for visual design, I build products that
-                balance performance, accessibility, and aesthetic detail. I enjoy collaborating with teams that care
-                deeply about craft.
+                A blend of engineering depth, AI experience, and product-first thinking across the stack.
               </p>
             </div>
-            <div className="grid gap-4 text-sm text-muted-foreground sm:grid-cols-2">
+            <div className="grid gap-4 text-sm text-muted-foreground md:grid-cols-3">
               <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
-                <h3 className="mb-1 text-sm font-medium tracking-tight text-foreground">Core Stack</h3>
-                <p>TypeScript, React, React Query, Tailwind CSS, shadcn/ui, modern tooling.</p>
+                <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">Engineering &amp; Development</h3>
+                <ul className="space-y-1 text-xs text-muted-foreground md:text-sm">
+                  <li>Full-Stack Web Development (React, Node.js, TypeScript)</li>
+                  <li>Scalable Backend Architecture &amp; REST APIs</li>
+                  <li>Database Design &amp; System Optimization</li>
+                </ul>
               </div>
               <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
-                <h3 className="mb-1 text-sm font-medium tracking-tight text-foreground">What I care about</h3>
-                <p>Delightful interactions, clean architecture, performance, and thoughtful details in every screen.</p>
+                <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">AI &amp; Intelligent Systems</h3>
+                <ul className="space-y-1 text-xs text-muted-foreground md:text-sm">
+                  <li>Machine Learning &amp; Applied AI Solutions</li>
+                  <li>Recommendation Systems &amp; Data Pipelines</li>
+                  <li>Prompt Engineering &amp; LLM-based Workflows</li>
+                </ul>
+              </div>
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
+                <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">
+                  Product &amp; Engineering Practices
+                </h3>
+                <ul className="space-y-1 text-xs text-muted-foreground md:text-sm">
+                  <li>System Design &amp; Architecture</li>
+                  <li>Performance Optimization &amp; Clean Code</li>
+                  <li>Agile Development &amp; Cross-functional Collaboration</li>
+                </ul>
               </div>
             </div>
           </section>
@@ -174,51 +222,85 @@ const Index = () => {
             aria-labelledby="projects-heading"
             className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10"
           >
-            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
+            <div className="space-y-6">
               <div>
                 <h2 id="projects-heading" className="text-lg font-semibold tracking-tight md:text-xl">
-                  Selected Projects
+                  Key Achievements &amp; Experience
                 </h2>
                 <p className="max-w-xl text-sm text-muted-foreground md:text-base">
-                  A snapshot of the kind of experiences I like to build—snappy interfaces, rich visuals, and clear
-                  storytelling.
+                  Recognition, leadership, and products that reflect how I think about engineering and impact.
                 </p>
               </div>
-            </div>
-            <div className="grid gap-4 md:grid-cols-3">
-              <article className="group flex flex-col justify-between rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:border-primary/40">
-                <div className="space-y-2">
-                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Cinematic Landing Page</h3>
-                  <p className="text-xs text-muted-foreground">
-                    A fullscreen, video-driven launch page with smooth scroll, layered depth, and subtle motion.
-                  </p>
+
+              {/* Key Achievements */}
+              <div className="space-y-3 rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+                <div className="flex flex-col items-start justify-between gap-3 md:flex-row md:items-center">
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Key Achievements</h3>
+                  <Button size="sm" variant="outline">
+                    View full achievement list
+                  </Button>
                 </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                  React · Tailwind · Motion
-                </p>
-              </article>
-              <article className="group flex flex-col justify-between rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:border-primary/40">
-                <div className="space-y-2">
-                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Interactive Dashboard</h3>
-                  <p className="text-xs text-muted-foreground">
-                    Data-rich interface with responsive layouts, charts, and micro-interactions that feel effortless.
+                <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
+                  <li>
+                    3× Hackathon Winner, recognized for innovation, execution, and real-world problem solving.
+                  </li>
+                  <li>
+                    Founder, NayaMarg – building a tech-driven platform enabling accessible and dignified employment
+                    opportunities.
+                  </li>
+                  <li>
+                    Top 10 – BRICS Startup Festival, selected for innovation and social impact.
+                  </li>
+                  <li>
+                    Lead Organizer – SunHacks (Asia&apos;s Largest GenAI Hackathon), managing large-scale operations and
+                    technical execution.
+                  </li>
+                  <li>Led and mentored 20+ engineers and designers across multiple national-level hackathons.</li>
+                </ul>
+              </div>
+
+              {/* Selected Experience */}
+              <div className="grid gap-4 md:grid-cols-2">
+                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm md:p-6">
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Founder – NayaMarg</h3>
+                  <p className="mt-2 text-xs text-muted-foreground md:text-sm">
+                    Built a workforce technology platform focused on connecting skilled workers with sustainable job
+                    opportunities. Led end-to-end product development, system architecture, and strategic direction
+                    while driving real-world adoption.
                   </p>
-                </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                  TypeScript · React Query
-                </p>
-              </article>
-              <article className="group flex flex-col justify-between rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:border-primary/40">
-                <div className="space-y-2">
-                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Creative Experiments</h3>
-                  <p className="text-xs text-muted-foreground">
-                    Small explorations in animation, WebGL-inspired visuals, and playful UI concepts.
+                </article>
+                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm md:p-6">
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">
+                    Lead – SECT India / Dark Arcane
+                  </h3>
+                  <p className="mt-2 text-xs text-muted-foreground md:text-sm">
+                    Directed technical teams across hackathons and innovation challenges, delivering solutions in AI,
+                    sustainability, and civic technology.
                   </p>
+                </article>
+              </div>
+
+              {/* What I&apos;m Known For / Currently Exploring */}
+              <div className="grid gap-4 md:grid-cols-2">
+                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">What I&apos;m Known For</h3>
+                  <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
+                    <li>Translating complex problems into scalable, usable systems.</li>
+                    <li>Combining engineering precision with product thinking.</li>
+                    <li>Building fast, reliable, and maintainable software.</li>
+                    <li>Leading teams with clarity, ownership, and execution focus.</li>
+                  </ul>
                 </div>
-                <p className="mt-3 text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-                  Creative Coding
-                </p>
-              </article>
+                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Currently Exploring</h3>
+                  <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
+                    <li>Advanced AI systems &amp; LLM-based workflows.</li>
+                    <li>Scalable backend architectures.</li>
+                    <li>High-performance frontend engineering.</li>
+                    <li>Product-led growth &amp; startup ecosystems.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
           </section>
 
