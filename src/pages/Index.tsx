@@ -93,21 +93,27 @@ const Index = () => {
               </a>
               <div className="hidden items-center gap-3 md:flex">
                 <a
-                  href="#contact"
+                  href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="LinkedIn"
                 >
                   <Linkedin className="h-4 w-4" />
                 </a>
                 <a
-                  href="#contact"
+                  href="https://github.com/anshrajore"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="GitHub"
                 >
                   <Github className="h-4 w-4" />
                 </a>
                 <a
-                  href="#contact"
+                  href="https://www.instagram.com/anshrajoreofficial/"
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="Instagram"
                 >
@@ -236,8 +242,10 @@ const Index = () => {
               <div className="space-y-3 rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
                 <div className="flex flex-col items-start justify-between gap-3 md:flex-row md:items-center">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Key Achievements</h3>
-                  <Button size="sm" variant="outline">
-                    View full achievement list
+                  <Button asChild size="sm" variant="outline">
+                    <a href="/Ansh_Rajore_Resume.pdf" target="_blank" rel="noreferrer">
+                      View full achievement list
+                    </a>
                   </Button>
                 </div>
                 <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
@@ -320,9 +328,13 @@ const Index = () => {
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Button size="lg">Email me</Button>
-              <Button size="lg" variant="outline">
-                View resume
+              <Button asChild size="lg">
+                <a href="#contact">Email me</a>
+              </Button>
+              <Button asChild size="lg" variant="outline">
+                <a href="/Ansh_Rajore_Resume.pdf" target="_blank" rel="noreferrer">
+                  View resume
+                </a>
               </Button>
             </div>
           </section>
