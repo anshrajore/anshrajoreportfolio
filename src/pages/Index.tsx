@@ -251,9 +251,17 @@ const Index = () => {
              aria-labelledby="intro-heading"
              className="space-y-4 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
            >
-             <h2 id="intro-heading" className="text-lg font-semibold tracking-tight md:text-xl">
-               Why I&apos;m building NayaMarg
-             </h2>
+              <div className="flex items-center gap-3">
+                <img
+                  src={nayamargLogo}
+                  alt="NayaMarg logo – Connecting People to Opportunities"
+                  className="h-8 w-8 rounded-full border border-border/70 bg-background/80 object-contain p-1 shadow-sm"
+                  loading="lazy"
+                />
+                <h2 id="intro-heading" className="text-lg font-semibold tracking-tight md:text-xl">
+                  Why I&apos;m building NayaMarg
+                </h2>
+              </div>
              <div className="space-y-3 text-sm text-muted-foreground md:text-base">
                <p className="max-w-2xl">
                  Coming from a background where I&apos;ve closely seen the challenges faced by blue-collar and semi-skilled
