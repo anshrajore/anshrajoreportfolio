@@ -1,16 +1,61 @@
+import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
 
 const Index = () => {
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    let isTicking = false;
+
+    const syncVideoToScroll = () => {
+      const doc = document.documentElement;
+      const scrollTop = window.scrollY || doc.scrollTop || 0;
+      const scrollHeight = doc.scrollHeight - window.innerHeight;
+      if (scrollHeight <= 0) return;
+
+      const progress = Math.min(Math.max(scrollTop / scrollHeight, 0), 1);
+      const duration = video.duration || 0;
+      if (!duration || Number.isNaN(duration)) return;
+
+      video.currentTime = progress * duration;
+    };
+
+    const onScroll = () => {
+      if (!isTicking) {
+        isTicking = true;
+        window.requestAnimationFrame(() => {
+          syncVideoToScroll();
+          isTicking = false;
+        });
+      }
+    };
+
+    const handleLoadedMetadata = () => {
+      video.pause();
+      syncVideoToScroll();
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    video.addEventListener("loadedmetadata", handleLoadedMetadata);
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      video.removeEventListener("loadedmetadata", handleLoadedMetadata);
+    };
+  }, []);
+
   return (
     <div className="relative min-h-screen text-foreground">
       {/* Fixed full-screen background video */}
       <video
+        ref={videoRef}
         className="fixed inset-0 -z-20 h-full w-full object-cover"
         src={heroVideo}
-        autoPlay
         muted
-        loop
         playsInline
       />
 
