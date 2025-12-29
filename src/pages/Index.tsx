@@ -374,56 +374,6 @@ const Index = () => {
                   </ul>
                 </div>
               </div>
-
-              {/* Case Study */}
-              <div className="mt-4 rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
-                <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-                  <div className="space-y-2 md:max-w-xl">
-                    <p className="text-[0.7rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">
-                      Case Study
-                    </p>
-                    <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">
-                      SunHacks – Scaling a GenAI Hackathon
-                    </h3>
-                    <p className="text-xs text-muted-foreground md:text-sm">
-                      Designed and led SunHacks, a large-scale GenAI hackathon that brought together thousands of
-                      builders. I owned the end-to-end experience—from systems and tooling to communication, ops, and
-                      on-ground execution.
-                    </p>
-                    <p className="text-xs text-muted-foreground md:text-sm">
-                      The goal: create a space where participants could experiment fearlessly while the underlying
-                      systems stayed calm and reliable.
-                    </p>
-                  </div>
-                  <div className="grid flex-1 gap-3 text-xs text-muted-foreground md:grid-cols-3 md:text-[0.7rem]">
-                    <div className="rounded-xl border border-border/60 bg-background/80 p-3">
-                      <p className="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">
-                        System Design
-                      </p>
-                      <ul className="mt-1 space-y-1 list-disc pl-4">
-                        <li>Participant and submission flows that scaled smoothly.</li>
-                        <li>Clear ownership across tools, stages, and teams.</li>
-                      </ul>
-                    </div>
-                    <div className="rounded-xl border border-border/60 bg-background/80 p-3">
-                      <p className="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">LLMs</p>
-                      <ul className="mt-1 space-y-1 list-disc pl-4">
-                        <li>Experimented with GenAI helpers for judging and participant support.</li>
-                        <li>Shaped prompts and workflows for reliability over hype.</li>
-                      </ul>
-                    </div>
-                    <div className="rounded-xl border border-border/60 bg-background/80 p-3">
-                      <p className="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">
-                        Leadership
-                      </p>
-                      <ul className="mt-1 space-y-1 list-disc pl-4">
-                        <li>Kept cross-functional teams aligned under time pressure.</li>
-                        <li>Balanced sponsor expectations with a builder-first experience.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </section>
 
