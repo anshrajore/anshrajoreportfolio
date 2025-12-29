@@ -58,7 +58,7 @@ const App = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    const timeout = setTimeout(() => setIsLoading(false), 1200);
+    const timeout = setTimeout(() => setIsLoading(false), 600);
     return () => clearTimeout(timeout);
   }, []);
 
