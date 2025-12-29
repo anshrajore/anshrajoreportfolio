@@ -329,7 +329,9 @@ const Index = () => {
             </div>
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg">
-                <a href="#contact">Email me</a>
+                <a href="mailto:anshrajore1266@gmail.com?subject=Let%27s%20build%20something%20memorable&body=Hi%20Ansh%2C%0D%0A%0D%0AI%27d%20love%20to%20connect%20about...">
+                  Email me
+                </a>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <a href="/Ansh_Rajore_Resume.pdf" target="_blank" rel="noreferrer">
