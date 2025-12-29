@@ -65,6 +65,7 @@ export default {
       },
       fontFamily: {
         cursive: ["Pacifico", "cursive"],
+        elegant: ["Playfair Display", "serif"],
       },
       keyframes: {
         "accordion-down": {
