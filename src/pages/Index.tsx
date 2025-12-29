@@ -336,13 +336,33 @@ const Index = () => {
               {/* What I&apos;m Known For / Currently Exploring */}
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
-                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">What I&apos;m Known For</h3>
-                  <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
-                    <li>Translating complex problems into scalable, usable systems.</li>
-                    <li>Combining engineering precision with product thinking.</li>
-                    <li>Building fast, reliable, and maintainable software.</li>
-                    <li>Leading teams with clarity, ownership, and execution focus.</li>
-                  </ul>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Skills → In Action</h3>
+                  <p className="mt-2 text-xs text-muted-foreground md:text-sm">
+                    How core skills show up in real work.
+                  </p>
+                  <div className="mt-3 grid gap-3 text-xs text-muted-foreground md:text-sm">
+                    <div>
+                      <p className="text-[0.7rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">System Design</p>
+                      <ul className="mt-1 space-y-1 list-disc pl-4">
+                        <li>Architected NayaMarg platform for scalable job matching.</li>
+                        <li>Designed end-to-end SunHacks infrastructure for thousands of participants.</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="text-[0.7rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">LLMs &amp; AI</p>
+                      <ul className="mt-1 space-y-1 list-disc pl-4">
+                        <li>Applied LLM workflows to automate and improve hackathon operations.</li>
+                        <li>Built AI-driven features inside product prototypes during national hackathons.</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <p className="text-[0.7rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">Leadership</p>
+                      <ul className="mt-1 space-y-1 list-disc pl-4">
+                        <li>Led SunHacks organising team end-to-end—from partnerships to on-ground execution.</li>
+                        <li>Guided teams to podium finishes at Smart Axis My India and Hackprix.</li>
+                      </ul>
+                    </div>
+                  </div>
                 </div>
                 <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Currently Exploring</h3>
