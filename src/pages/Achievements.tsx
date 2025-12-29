@@ -38,9 +38,9 @@ const Achievements = () => {
             id="achievements-hero-heading"
             className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
           >
-            <span className="font-cursive block text-4xl sm:text-5xl md:text-6xl">A year of building</span>
-            <span className="mt-1 block text-sm font-normal uppercase tracking-[0.35em] text-muted-foreground">
-              leading, learning &amp; building in public
+            <span className="font-cursive block text-4xl sm:text-5xl md:text-6xl">Building, leading &amp; learning</span>
+            <span className="mt-1 block text-xs font-medium uppercase tracking-[0.4em] text-muted-foreground">
+              a year in public
             </span>
           </h1>
           <p className="text-sm text-muted-foreground sm:text-base">
