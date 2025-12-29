@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Github, Instagram, Linkedin } from "lucide-react";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
+import profileImage from "@/assets/profile.png";
 
 const Index = () => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -177,25 +178,47 @@ const Index = () => {
             aria-labelledby="hero-heading"
             className="flex min-h-[60vh] flex-col justify-center gap-8 py-8 md:min-h-[70vh]"
           >
-            <div className="max-w-3xl space-y-6 rounded-3xl bg-background/60 p-6 shadow-lg backdrop-blur-md md:p-10 animate-hero-float">
-              <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">Portfolio</p>
-              <h1
-                id="hero-heading"
-                className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
-              >
-                Ansh – Software Engineer &amp; Creative Developer
-              </h1>
-              <p className="max-w-xl text-balance text-sm text-muted-foreground sm:text-base">
-                I design and build modern web experiences that feel cinematic, fast, and thoughtfully crafted—bridging
-                clean engineering with expressive visuals.
-              </p>
-              <div className="flex flex-wrap gap-3 pt-2">
-                <Button size="lg" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg">
-                  View selected work
-                </Button>
-                <Button size="lg" variant="outline" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
-                  Get in touch
-                </Button>
+            <div className="grid gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,1.4fr)] md:items-center">
+              <div className="max-w-3xl space-y-6 rounded-3xl bg-background/60 p-6 shadow-lg backdrop-blur-md md:p-10 animate-hero-float">
+                <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">Portfolio</p>
+                <h1
+                  id="hero-heading"
+                  className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
+                >
+                  Ansh – Software Engineer &amp; Creative Developer
+                </h1>
+                <p className="max-w-xl text-balance text-sm text-muted-foreground sm:text-base">
+                  I design and build modern web experiences that feel cinematic, fast, and thoughtfully crafted—bridging
+                  clean engineering with expressive visuals.
+                </p>
+                <div className="flex flex-wrap gap-3 pt-2">
+                  <Button size="lg" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg">
+                    View selected work
+                  </Button>
+                  <Button size="lg" variant="outline" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
+                    Get in touch
+                  </Button>
+                </div>
+              </div>
+              <div className="mx-auto flex max-w-xs items-center justify-center md:max-w-sm">
+                <div className="relative w-full max-w-xs rounded-3xl border border-border/70 bg-background/80 p-2 shadow-lg backdrop-blur-md animate-hero-float">
+                  <div className="relative overflow-hidden rounded-2xl">
+                    <img
+                      src={profileImage}
+                      alt="Portrait of Ansh Rajore, Software Engineer"
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                    />
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+                  </div>
+                  <div className="mt-3 space-y-1 px-1 pb-1 text-xs text-muted-foreground">
+                    <p className="text-[0.7rem] font-semibold uppercase tracking-[0.25em] text-muted-foreground">
+                      Ansh Rajore
+                    </p>
+                    <p className="text-foreground">Software Engineer &amp; Creative Developer</p>
+                    <p className="text-[0.7rem]">Building AI-native products, systems, and experiences.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </section>
