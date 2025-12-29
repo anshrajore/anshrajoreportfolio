@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -9,21 +10,51 @@ import Achievements from "./pages/Achievements";
 
 const queryClient = new QueryClient();
 
-const App = () => (
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/achievements" element={<Achievements />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
-    </TooltipProvider>
-  </QueryClientProvider>
-);
+const LoadingScreen = () => {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-background text-foreground">
+      <div className="relative flex flex-col items-center gap-4 rounded-3xl border border-border/60 bg-background/80 px-10 py-8 shadow-lg">
+        <div className="relative h-10 w-10">
+          <div className="absolute inset-0 rounded-full border-2 border-muted/60 border-t-primary animate-spin" />
+          <div className="absolute inset-2 rounded-full bg-background" />
+        </div>
+        <div className="space-y-1 text-center">
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground">Loading</p>
+          <p className="text-sm text-muted-foreground">Composing the portfolio experience…</p>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const App = () => {
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const timeout = setTimeout(() => setIsLoading(false), 1200);
+    return () => clearTimeout(timeout);
+  }, []);
+
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        {isLoading ? (
+          <LoadingScreen />
+        ) : (
+          <BrowserRouter>
+            <Routes>
+              <Route path="/" element={<Index />} />
+              <Route path="/achievements" element={<Achievements />} />
+              {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </BrowserRouter>
+        )}
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+};
 
 export default App;
