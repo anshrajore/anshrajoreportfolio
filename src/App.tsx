@@ -11,6 +11,30 @@ import Achievements from "./pages/Achievements";
 const queryClient = new QueryClient();
 
 const LoadingScreen = () => {
+  const greetings = [
+    "Hello",
+    "Namaste",
+    "Hola",
+    "Bonjour",
+    "Ciao",
+    "Konnichiwa",
+    "Annyeong",
+    "Salam",
+    "Guten Tag",
+    "Olá",
+    "Merhaba",
+  ];
+
+  const [greetingIndex, setGreetingIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setGreetingIndex((prev) => (prev + 1) % greetings.length);
+    }, 900);
+
+    return () => clearInterval(interval);
+  }, [greetings.length]);
+
   return (
     <div className="flex min-h-screen items-center justify-center bg-background text-foreground">
       <div className="relative flex flex-col items-center gap-4 rounded-3xl border border-border/60 bg-background/80 px-10 py-8 shadow-lg">
@@ -20,7 +44,7 @@ const LoadingScreen = () => {
         </div>
         <div className="space-y-1 text-center">
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground">
-            Hola • Namaste • Bonjour • Hello
+            {greetings[greetingIndex]}
           </p>
           <p className="text-sm font-medium">Welcome to Ansh Dev World</p>
           <p className="text-xs text-muted-foreground">Composing your portfolio experience…</p>
