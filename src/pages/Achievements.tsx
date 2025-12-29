@@ -31,7 +31,7 @@ const Achievements = () => {
       <main className="container space-y-12 py-10 md:py-16">
         <section
           aria-labelledby="achievements-hero-heading"
-          className="mx-auto max-w-3xl space-y-4 text-center"
+          className="mx-auto max-w-3xl space-y-4 text-center animate-hero-float"
         >
           <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">2025 Recap</p>
           <h1
@@ -51,7 +51,7 @@ const Achievements = () => {
 
         <section aria-label="Highlights from 2025" className="space-y-10">
           <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center">
-            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <img
                 src={recap1}
                 alt="Organising SunHacks, a large GenAI hackathon with record participation"
@@ -59,7 +59,7 @@ const Achievements = () => {
                 className="h-full w-full object-cover"
               />
             </figure>
-            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
                 Organised the World&apos;s Largest GenAI Hackathon
               </h2>
