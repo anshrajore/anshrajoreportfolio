@@ -19,8 +19,11 @@ const LoadingScreen = () => {
           <div className="absolute inset-2 rounded-full bg-background" />
         </div>
         <div className="space-y-1 text-center">
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground">Loading</p>
-          <p className="text-sm text-muted-foreground">Composing the portfolio experience…</p>
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground">
+            Hola • Namaste • Bonjour • Hello
+          </p>
+          <p className="text-sm font-medium">Welcome to Ansh Dev World</p>
+          <p className="text-xs text-muted-foreground">Composing your portfolio experience…</p>
         </div>
       </div>
     </div>
