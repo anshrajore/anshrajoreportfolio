@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Github, Instagram, Linkedin } from "lucide-react";
+import { Github, Instagram, Linkedin, MessageCircle, Target, Workflow } from "lucide-react";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
 import profileImage from "@/assets/profile.png";
 import nayamargLogo from "@/assets/nayamarg-logo.jpeg";
@@ -324,6 +324,54 @@ const Index = () => {
             </div>
           </section>
 
+          {/* How I Work */}
+          <section
+            id="how-i-work"
+            aria-labelledby="how-i-work-heading"
+            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
+          >
+            <div className="space-y-2">
+              <h2 id="how-i-work-heading" className="text-lg font-semibold tracking-tight md:text-xl">
+                How I Work - Ansh Rajore&apos;s Engineering Philosophy
+              </h2>
+              <p className="max-w-2xl text-sm text-muted-foreground md:text-base">
+                A practical, founder-style way of building products that balances speed, quality, and real-world impact.
+              </p>
+            </div>
+            <div className="grid gap-4 text-sm text-muted-foreground md:grid-cols-3">
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <div className="mb-2 flex items-center gap-2 text-foreground">
+                  <Target className="h-4 w-4 text-primary" />
+                  <h3 className="text-sm font-medium tracking-tight">Bias to ship, without shipping junk</h3>
+                </div>
+                <p className="text-xs text-muted-foreground md:text-sm">
+                  I move fast on the 80% that matters, then tighten the last 20% with small, high-leverage iterations instead of
+                  endless planning.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <div className="mb-2 flex items-center gap-2 text-foreground">
+                  <Workflow className="h-4 w-4 text-primary" />
+                  <h3 className="text-sm font-medium tracking-tight">Data-informed, founder mindset</h3>
+                </div>
+                <p className="text-xs text-muted-foreground md:text-sm">
+                  I treat every feature like a mini product: clarify whose life it improves, define success upfront, and use
+                  data to decide what to simplify or scale.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <div className="mb-2 flex items-center gap-2 text-foreground">
+                  <MessageCircle className="h-4 w-4 text-primary" />
+                  <h3 className="text-sm font-medium tracking-tight">Over-communicate and de-risk</h3>
+                </div>
+                <p className="text-xs text-muted-foreground md:text-sm">
+                  I share tradeoffs early, surface unknowns, and keep stakeholders in the loop so there are no surprises - just
+                  predictable, compounding progress.
+                </p>
+              </div>
+            </div>
+          </section>
+ 
           {/* Projects */}
           <section
             id="projects"
