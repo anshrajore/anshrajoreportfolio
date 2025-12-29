@@ -392,7 +392,7 @@ const Index = () => {
               <div className="space-y-3 rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                 <div className="flex flex-col items-start justify-between gap-3 md:flex-row md:items-center">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Key Achievements</h3>
-                  <Button asChild size="sm" variant="outline">
+                  <Button asChild size="sm">
                     <a href="/achievements">
                       View full achievement list
                     </a>
