@@ -357,9 +357,8 @@ const Index = () => {
                 <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Founder – NayaMarg</h3>
                   <p className="mt-2 text-xs text-muted-foreground md:text-sm">
-                    Built a workforce technology platform focused on connecting skilled workers with sustainable job
-                    opportunities. Led end-to-end product development, system architecture, and strategic direction
-                    while driving real-world adoption.
+                    Designing and scaling NayaMarg, an AI-powered workforce platform for India&apos;s blue-collar and semi-skilled
+                    workers—owning product, architecture, and execution to turn a mission into a working system.
                   </p>
                 </article>
                 <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
