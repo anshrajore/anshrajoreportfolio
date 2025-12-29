@@ -92,11 +92,22 @@ export default {
             transform: "translateY(-6px)",
           },
         },
+        "fade-in-soft": {
+          "0%": {
+            opacity: "0",
+            transform: "translateY(12px)",
+          },
+          "100%": {
+            opacity: "1",
+            transform: "translateY(0)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "hero-float": "hero-float 6s ease-in-out infinite",
+        "fade-in-soft": "fade-in-soft 0.6s ease-out forwards",
       },
     },
   },

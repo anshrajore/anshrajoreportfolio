@@ -10,6 +10,28 @@ import recap6 from "@/assets/recap-6.png";
 const Achievements = () => {
   useEffect(() => {
     document.title = "Ansh Rajore | Achievements & 2025 Recap";
+
+    const cards = document.querySelectorAll<HTMLElement>("[data-achievement]");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("animate-fade-in-soft");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    cards.forEach((card) => {
+      card.classList.add("opacity-0", "translate-y-3");
+      observer.observe(card);
+    });
+
+    return () => {
+      observer.disconnect();
+    };
   }, []);
 
   return (
@@ -50,7 +72,10 @@ const Achievements = () => {
         </section>
 
         <section aria-label="Highlights from 2025" className="space-y-10">
-          <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center"
+            data-achievement
+          >
             <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <img
                 src={recap1}
@@ -84,8 +109,11 @@ const Achievements = () => {
             </article>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
-            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center"
+            data-achievement
+          >
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-1">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
                 Representing Dark Arcane at National Startup Day
               </h2>
@@ -109,7 +137,7 @@ const Achievements = () => {
                 </a>
               </div>
             </article>
-            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-2">
               <img
                 src={recap2}
                 alt="Speaking and representing Dark Arcane on stage during National Startup Day 2025"
@@ -119,8 +147,11 @@ const Achievements = () => {
             </figure>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] md:items-center">
-            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] md:items-center"
+            data-achievement
+          >
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <img
                 src={recap3}
                 alt="Presenting and networking at a BRICS entrepreneurship platform"
@@ -128,7 +159,7 @@ const Achievements = () => {
                 className="h-full w-full object-cover"
               />
             </figure>
-            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
                 Pitching on a BRICS platform
               </h2>
@@ -155,8 +186,11 @@ const Achievements = () => {
             </article>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
-            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center"
+            data-achievement
+          >
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-1">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">Leading through chaos – TechUdaan</h2>
               <p className="text-sm text-muted-foreground">
                 2025 began with a real leadership stress test: organising TechUdaan when an unexpected bee attack
@@ -178,7 +212,7 @@ const Achievements = () => {
                 </a>
               </div>
             </article>
-            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-2">
               <img
                 src={recap4}
                 alt="TechUdaan event team photos and press coverage after overcoming unexpected challenges"
@@ -188,8 +222,11 @@ const Achievements = () => {
             </figure>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center">
-            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center"
+            data-achievement
+          >
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <img
                 src={recap5}
                 alt="Winning Smart Axis My India hackathon with a large cheque and event badge"
@@ -197,7 +234,7 @@ const Achievements = () => {
                 className="h-full w-full object-cover"
               />
             </figure>
-            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
                 Smart Axis My India – 1st Runner Up
               </h2>
@@ -223,8 +260,11 @@ const Achievements = () => {
             </article>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
-            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+          <div
+            className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center"
+            data-achievement
+          >
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-1">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
                 Hackprix National – 1st Runner Up
               </h2>
@@ -248,7 +288,7 @@ const Achievements = () => {
                 </a>
               </div>
             </article>
-            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:order-2">
               <img
                 src={recap6}
                 alt="Receiving Hackprix national hackathon prize and standing beside event banner"
