@@ -508,12 +508,8 @@ const Index = () => {
                   <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Studied together</p>
                 </header>
                 <p className="flex-1 text-xs md:text-sm">
-                  Ansh Rajore is a highly driven and innovative individual with a strong ability to turn ideas into impactful
-                  solutions. His technical skills combined with a sharp problem solving mindset make him stand out in
-                  competitive environments like hackathons and real world projects. Ansh approaches every challenge with
-                  curiosity, dedication and clarity of thought. He is a reliable team player, a quick learner and someone who
-                  consistently delivers quality results. I strongly recommend Ansh for any opportunity where passion,
-                  technology and execution matter.
+                  Highly driven, innovative, and reliable — Ansh consistently turns ideas into impactful solutions and
+                  delivers high-quality work in competitive, real-world environments.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
@@ -521,7 +517,7 @@ const Index = () => {
                   rel="noreferrer"
                   className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
                 >
-                  View on LinkedIn – Please scroll to the Recommendations section
+                  Read more on LinkedIn · Please scroll to the Recommendations section
                 </a>
               </article>
 
@@ -535,17 +531,8 @@ const Index = () => {
                   <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Worked on the same team</p>
                 </header>
                 <p className="flex-1 text-xs md:text-sm">
-                  I highly recommend Ansh for opportunities in AI development, hackathons, early-stage startups, and tech
-                  leadership roles. What really stands out about Ansh is his initiative and ownership. In fast-moving,
-                  high-pressure environments like national hackathons and startup ecosystems, he doesn&apos;t wait for
-                  instructions – he takes charge, adapts quickly, and gets things done. As the lead organiser of SUNHacks,
-                  positioned as Asia&apos;s largest GenAI hackathon, Ansh played a key role in bringing together 2000+ students
-                  and 600+ teams. From shaping meaningful problem statements to managing large-scale operations and
-                  coordinating with mentors, partners, and communities, he handled it all with clarity and confidence. More
-                  than just an event, SUNHacks reflects Ansh&apos;s vision to build a strong AI and ML culture, giving students
-                  and builders a platform to experiment with Generative AI, ship fast, and work with modern tools and APIs.
-                  Any team looking for someone who combines hands-on AI and ML experience with the ability to lead and scale
-                  large GenAI initiatives will find immense value in Ansh and his work.
+                  Ansh brings rare initiative and ownership — leading SUNHacks and high-pressure teams with clarity,
+                  speed, and a strong AI/ML product mindset.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
@@ -553,7 +540,7 @@ const Index = () => {
                   rel="noreferrer"
                   className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
                 >
-                  View on LinkedIn – Please scroll to the Recommendations section
+                  Read more on LinkedIn · Please scroll to the Recommendations section
                 </a>
               </article>
 
@@ -565,12 +552,8 @@ const Index = () => {
                   <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Worked on the same team</p>
                 </header>
                 <p className="flex-1 text-xs md:text-sm">
-                  I&apos;ve worked closely with Ansh and have seen firsthand how reliably he takes ownership and delivers. He has a
-                  strong ability to turn ideas into practical outcomes, whether leading Team Dark Arcane in demanding
-                  hackathons or handling the responsibility of organizing large-scale initiatives like SunHacks. Ansh brings
-                  solid technical depth in AI/ML along with a calm, disciplined leadership style. He follows through, makes
-                  thoughtful decisions, and consistently raises the quality of work around him. I would confidently recommend
-                  him for roles in AI, startups, and teams that value execution and impact.
+                  A calm, disciplined leader who takes true ownership — Ansh reliably turns ambitious ideas into
+                  practical outcomes across AI, hackathons, and large-scale initiatives.
                 </p>
                 <a
                   href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
@@ -578,7 +561,7 @@ const Index = () => {
                   rel="noreferrer"
                   className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
                 >
-                  View on LinkedIn – Please scroll to the Recommendations section
+                  Read more on LinkedIn · Please scroll to the Recommendations section
                 </a>
               </article>
             </div>
