@@ -494,17 +494,7 @@ const Index = () => {
               </h2>
               <p className="max-w-xl text-sm text-muted-foreground md:text-base">
                 Open to roles, collaborations, and creative projects. Share a brief about what you&apos;re building and
-                we&apos;ll take it from there. The best place to connect is via
-                {" "}
-                <a
-                  href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-medium text-primary underline-offset-4 hover:underline"
-                >
-                  LinkedIn
-                </a>
-                . Please scroll to the Recommendations section.
+                we&apos;ll take it from there.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
