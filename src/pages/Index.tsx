@@ -1,10 +1,11 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Github, Instagram, Linkedin } from "lucide-react";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
 
 const Index = () => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [activeSection, setActiveSection] = useState<string>("hero");
 
   useEffect(() => {
     const video = videoRef.current;
@@ -46,6 +47,28 @@ const Index = () => {
     return () => {
       window.removeEventListener("scroll", onScroll);
       video.removeEventListener("loadedmetadata", handleLoadedMetadata);
+    };
+  }, []);
+
+  useEffect(() => {
+    const sections = document.querySelectorAll<HTMLElement>("section[id]");
+    if (!sections.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    return () => {
+      observer.disconnect();
     };
   }, []);
 
@@ -96,7 +119,7 @@ const Index = () => {
                   href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="LinkedIn"
                 >
                   <Linkedin className="h-4 w-4" />
@@ -105,7 +128,7 @@ const Index = () => {
                   href="https://github.com/anshrajore"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="GitHub"
                 >
                   <Github className="h-4 w-4" />
@@ -114,12 +137,12 @@ const Index = () => {
                   href="https://www.instagram.com/anshrajoreofficial/"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                  className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/60 p-2 text-muted-foreground shadow-sm transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md transition-colors hover:border-primary/60 hover:text-primary"
                   aria-label="Instagram"
                 >
                   <Instagram className="h-4 w-4" />
                 </a>
-                <Button asChild variant="outline" size="sm">
+                <Button asChild variant="outline" size="sm" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
                   <a href="#contact">Let&apos;s talk</a>
                 </Button>
               </div>
@@ -128,6 +151,26 @@ const Index = () => {
         </header>
 
         <main id="top" className="container flex flex-1 flex-col gap-24 py-10 md:py-20">
+          {/* Scroll progress bullets */}
+          <aside className="pointer-events-none fixed inset-y-1/2 right-4 z-30 hidden -translate-y-1/2 flex-col items-center gap-3 md:flex">
+            {[
+              { id: "hero", label: "Hero" },
+              { id: "intro", label: "Intro" },
+              { id: "about", label: "Expertise" },
+              { id: "projects", label: "Work" },
+              { id: "contact", label: "Contact" },
+            ].map((section) => (
+              <a
+                key={section.id}
+                href={`#${section.id}`}
+                aria-label={section.label}
+                className={`pointer-events-auto h-2.5 w-2.5 rounded-full border border-border/70 transition-all duration-200 hover:scale-110 ${
+                  activeSection === section.id ? "bg-primary" : "bg-background/60"
+                }`}
+              />
+            ))}
+          </aside>
+
           {/* Hero */}
           <section
             id="hero"
@@ -147,8 +190,10 @@ const Index = () => {
                 clean engineering with expressive visuals.
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
-                <Button size="lg">View selected work</Button>
-                <Button size="lg" variant="outline">
+                <Button size="lg" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg">
+                  View selected work
+                </Button>
+                <Button size="lg" variant="outline" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
                   Get in touch
                 </Button>
               </div>
@@ -328,12 +373,12 @@ const Index = () => {
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Button asChild size="lg">
+              <Button asChild size="lg" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-lg">
                 <a href="mailto:anshrajore1266@gmail.com?subject=Let%27s%20build%20something%20memorable&body=Hi%20Ansh%2C%0D%0A%0D%0AI%27d%20love%20to%20connect%20about...">
                   Email me
                 </a>
               </Button>
-              <Button asChild size="lg" variant="outline">
+              <Button asChild size="lg" variant="outline" className="transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md">
                 <a href="/Ansh_Rajore_Resume.pdf" target="_blank" rel="noreferrer">
                   View resume
                 </a>
