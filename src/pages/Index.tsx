@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Github, Instagram, Linkedin } from "lucide-react";
 import heroVideo from "@/assets/hero-video-portfolio.mp4";
 import profileImage from "@/assets/profile.png";
+import nayamargLogo from "@/assets/nayamarg-logo.jpeg";
 
 const Index = () => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -180,7 +181,15 @@ const Index = () => {
            >
              <div className="grid gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,1.4fr)] md:items-center">
                <div className="max-w-3xl space-y-6 rounded-3xl bg-background/60 p-6 shadow-lg backdrop-blur-md md:p-10 animate-hero-float">
-                 <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">Founder · NayaMarg</p>
+                 <div className="flex items-center gap-3">
+                   <img
+                     src={nayamargLogo}
+                     alt="NayaMarg logo – Connecting People to Opportunities"
+                     className="h-10 w-10 rounded-full border border-border/70 bg-background/80 object-contain p-1 shadow-sm"
+                     loading="lazy"
+                   />
+                   <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">Founder · NayaMarg</p>
+                 </div>
                  <h1
                    id="hero-heading"
                    className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
