@@ -482,6 +482,108 @@ const Index = () => {
             </div>
           </section>
 
+          {/* Recommendations */}
+          <section
+            id="recommendations"
+            aria-labelledby="recommendations-heading"
+            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
+          >
+            <div className="space-y-2">
+              <h2 id="recommendations-heading" className="text-lg font-semibold tracking-tight md:text-xl">
+                Recommendations
+              </h2>
+              <p className="max-w-2xl text-sm text-muted-foreground md:text-base">
+                How people who&apos;ve built with me describe my work, ownership, and impact.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-3">
+              <article className="flex flex-col rounded-2xl border border-border/70 bg-background/60 p-4 text-sm text-muted-foreground shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
+                <header className="mb-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">From</p>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Tanishq Tiwari</h3>
+                  <p className="text-xs text-muted-foreground">
+                    4× Hackathon Winner · Mentor @ Leads Community, Sandip University · Microsoft Certified: Azure AI
+                    Fundamentals · AI/ML &amp; Data Science Engineer
+                  </p>
+                  <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Studied together</p>
+                </header>
+                <p className="flex-1 text-xs md:text-sm">
+                  Ansh Rajore is a highly driven and innovative individual with a strong ability to turn ideas into impactful
+                  solutions. His technical skills combined with a sharp problem solving mindset make him stand out in
+                  competitive environments like hackathons and real world projects. Ansh approaches every challenge with
+                  curiosity, dedication and clarity of thought. He is a reliable team player, a quick learner and someone who
+                  consistently delivers quality results. I strongly recommend Ansh for any opportunity where passion,
+                  technology and execution matter.
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
+                >
+                  View on LinkedIn – Please scroll to the Recommendations section
+                </a>
+              </article>
+
+              <article className="flex flex-col rounded-2xl border border-border/70 bg-background/60 p-4 text-sm text-muted-foreground shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
+                <header className="mb-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">From</p>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Sai Kannadkar</h3>
+                  <p className="text-xs text-muted-foreground">
+                    CS Junior · Building SECT 2.0 · Dev @ Heart · Building with AI/ML · Student Council
+                  </p>
+                  <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Worked on the same team</p>
+                </header>
+                <p className="flex-1 text-xs md:text-sm">
+                  I highly recommend Ansh for opportunities in AI development, hackathons, early-stage startups, and tech
+                  leadership roles. What really stands out about Ansh is his initiative and ownership. In fast-moving,
+                  high-pressure environments like national hackathons and startup ecosystems, he doesn&apos;t wait for
+                  instructions – he takes charge, adapts quickly, and gets things done. As the lead organiser of SUNHacks,
+                  positioned as Asia&apos;s largest GenAI hackathon, Ansh played a key role in bringing together 2000+ students
+                  and 600+ teams. From shaping meaningful problem statements to managing large-scale operations and
+                  coordinating with mentors, partners, and communities, he handled it all with clarity and confidence. More
+                  than just an event, SUNHacks reflects Ansh&apos;s vision to build a strong AI and ML culture, giving students
+                  and builders a platform to experiment with Generative AI, ship fast, and work with modern tools and APIs.
+                  Any team looking for someone who combines hands-on AI and ML experience with the ability to lead and scale
+                  large GenAI initiatives will find immense value in Ansh and his work.
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
+                >
+                  View on LinkedIn – Please scroll to the Recommendations section
+                </a>
+              </article>
+
+              <article className="flex flex-col rounded-2xl border border-border/70 bg-background/60 p-4 text-sm text-muted-foreground shadow-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
+                <header className="mb-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">From</p>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground">Tejas Jadhav</h3>
+                  <p className="text-xs text-muted-foreground">Founder SECT India · Building ELRON · UN Intern</p>
+                  <p className="mt-1 text-[0.7rem] text-muted-foreground">December 23, 2025 · Worked on the same team</p>
+                </header>
+                <p className="flex-1 text-xs md:text-sm">
+                  I&apos;ve worked closely with Ansh and have seen firsthand how reliably he takes ownership and delivers. He has a
+                  strong ability to turn ideas into practical outcomes, whether leading Team Dark Arcane in demanding
+                  hackathons or handling the responsibility of organizing large-scale initiatives like SunHacks. Ansh brings
+                  solid technical depth in AI/ML along with a calm, disciplined leadership style. He follows through, makes
+                  thoughtful decisions, and consistently raises the quality of work around him. I would confidently recommend
+                  him for roles in AI, startups, and teams that value execution and impact.
+                </p>
+                <a
+                  href="https://www.linkedin.com/in/ansh-rajore-98a7b629b/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-3 text-xs font-medium text-primary underline-offset-4 hover:underline"
+                >
+                  View on LinkedIn – Please scroll to the Recommendations section
+                </a>
+              </article>
+            </div>
+          </section>
+
           {/* Contact / Footer */}
           <section
             id="contact"
