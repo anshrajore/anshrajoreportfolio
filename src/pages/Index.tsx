@@ -367,10 +367,11 @@ const Index = () => {
                 <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Currently Exploring</h3>
                   <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
-                    <li>Advanced AI systems &amp; LLM-based workflows.</li>
-                    <li>Scalable backend architectures.</li>
-                    <li>High-performance frontend engineering.</li>
-                    <li>Product-led growth &amp; startup ecosystems.</li>
+                    <li>Production-grade LLM systems: retrieval, evaluation, and safety for real users.</li>
+                    <li>Scalable backend architectures that stay simple to operate and debug.</li>
+                    <li>High-performance frontends that feel cinematic but ship in milliseconds.</li>
+                    <li>Product-led growth loops for early-stage products and communities.</li>
+                    <li>Bringing AI into everyday workflows for teams who aren&apos;t &quot;AI experts&quot; yet.</li>
                   </ul>
                 </div>
               </div>
