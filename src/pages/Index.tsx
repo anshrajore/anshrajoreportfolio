@@ -159,7 +159,7 @@ const Index = () => {
           <section
             id="intro"
             aria-labelledby="intro-heading"
-            className="space-y-4 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10"
+            className="space-y-4 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
           >
             <h2 id="intro-heading" className="text-lg font-semibold tracking-tight md:text-xl">
               Intro
@@ -182,7 +182,7 @@ const Index = () => {
           <section
             id="about"
             aria-labelledby="about-heading"
-            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10"
+            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
           >
             <div className="space-y-2">
               <h2 id="about-heading" className="text-lg font-semibold tracking-tight md:text-xl">
@@ -193,7 +193,7 @@ const Index = () => {
               </p>
             </div>
             <div className="grid gap-4 text-sm text-muted-foreground md:grid-cols-3">
-              <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">Engineering &amp; Development</h3>
                 <ul className="space-y-1 text-xs text-muted-foreground md:text-sm">
                   <li>Full-Stack Web Development (React, Node.js, TypeScript)</li>
@@ -201,7 +201,7 @@ const Index = () => {
                   <li>Database Design &amp; System Optimization</li>
                 </ul>
               </div>
-              <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">AI &amp; Intelligent Systems</h3>
                 <ul className="space-y-1 text-xs text-muted-foreground md:text-sm">
                   <li>Machine Learning &amp; Applied AI Solutions</li>
@@ -209,7 +209,7 @@ const Index = () => {
                   <li>Prompt Engineering &amp; LLM-based Workflows</li>
                 </ul>
               </div>
-              <div className="rounded-2xl border border-border/70 bg-background/60 p-4">
+              <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg">
                 <h3 className="mb-2 text-sm font-medium tracking-tight text-foreground">
                   Product &amp; Engineering Practices
                 </h3>
@@ -226,7 +226,7 @@ const Index = () => {
           <section
             id="projects"
             aria-labelledby="projects-heading"
-            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10"
+            className="space-y-6 rounded-3xl bg-background/70 p-6 shadow-md backdrop-blur md:p-10 animate-fade-in-soft"
           >
             <div className="space-y-6">
               <div>
@@ -239,14 +239,14 @@ const Index = () => {
               </div>
 
               {/* Key Achievements */}
-              <div className="space-y-3 rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+              <div className="space-y-3 rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                 <div className="flex flex-col items-start justify-between gap-3 md:flex-row md:items-center">
-              <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Key Achievements</h3>
-              <Button asChild size="sm" variant="outline">
-                <a href="/achievements">
-                  View full achievement list
-                </a>
-              </Button>
+                  <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Key Achievements</h3>
+                  <Button asChild size="sm" variant="outline">
+                    <a href="/achievements">
+                      View full achievement list
+                    </a>
+                  </Button>
                 </div>
                 <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
                   <li>
@@ -269,7 +269,7 @@ const Index = () => {
 
               {/* Selected Experience */}
               <div className="grid gap-4 md:grid-cols-2">
-                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm md:p-6">
+                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Founder – NayaMarg</h3>
                   <p className="mt-2 text-xs text-muted-foreground md:text-sm">
                     Built a workforce technology platform focused on connecting skilled workers with sustainable job
@@ -277,7 +277,7 @@ const Index = () => {
                     while driving real-world adoption.
                   </p>
                 </article>
-                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm md:p-6">
+                <article className="rounded-2xl border border-border/70 bg-background/60 p-4 shadow-sm transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">
                     Lead – SECT India / Dark Arcane
                   </h3>
@@ -290,7 +290,7 @@ const Index = () => {
 
               {/* What I&apos;m Known For / Currently Exploring */}
               <div className="grid gap-4 md:grid-cols-2">
-                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">What I&apos;m Known For</h3>
                   <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
                     <li>Translating complex problems into scalable, usable systems.</li>
@@ -299,7 +299,7 @@ const Index = () => {
                     <li>Leading teams with clarity, ownership, and execution focus.</li>
                   </ul>
                 </div>
-                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 md:p-6">
+                <div className="rounded-2xl border border-border/70 bg-background/60 p-4 transition-transform duration-300 hover:-translate-y-1 hover:shadow-lg md:p-6">
                   <h3 className="text-sm font-semibold tracking-tight text-foreground md:text-base">Currently Exploring</h3>
                   <ul className="mt-2 space-y-2 text-xs text-muted-foreground md:text-sm">
                     <li>Advanced AI systems &amp; LLM-based workflows.</li>
