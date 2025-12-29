@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Linkedin } from "lucide-react";
 import recap1 from "@/assets/recap-1.png";
 import recap2 from "@/assets/recap-2.png";
 import recap3 from "@/assets/recap-3.png";
@@ -57,16 +58,26 @@ const Achievements = () => {
             </figure>
             <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
               <h2 className="text-base font-semibold tracking-tight md:text-lg">
-                World&apos;s Largest GenAI Hackathon – SUNHACKS
+                Organised the World&apos;s Largest GenAI Hackathon
               </h2>
               <p className="text-sm text-muted-foreground">
-                Orchestrated end-to-end operations, from partnerships and logistics to experience design, for a
-                record-breaking GenAI hackathon. The real win wasn&apos;t the scale—it was building a space where hundreds of
-                builders could experiment without fear.
+                Led the planning and execution of SUNHACKS, bringing together thousands of innovators to build, learn,
+                and compete at scale.
               </p>
               <p className="text-sm text-muted-foreground">
-                Learned how to keep energy high, communication clear, and teams calm when things don&apos;t go to plan.
+                This experience strengthened my leadership, coordination, and ability to deliver under pressure.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
           </div>
 
@@ -83,6 +94,17 @@ const Achievements = () => {
               <p className="text-sm text-muted-foreground">
                 Walking off that stage meant more than a talk; it meant owning the responsibility to build for scale.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
             <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
               <img
@@ -116,6 +138,17 @@ const Achievements = () => {
                 This experience sharpened how I think about impact, policy, and building products that outlive hype
                 cycles.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
           </div>
 
@@ -130,6 +163,17 @@ const Achievements = () => {
               <p className="text-sm text-muted-foreground">
                 Moments like this teach more than any playbook—leadership shows up when things stop going to plan.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
             <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
               <img
@@ -162,6 +206,17 @@ const Achievements = () => {
               <p className="text-sm text-muted-foreground">
                 It strengthened my belief that speed and quality can co-exist when the team shares the same intent.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
           </div>
 
@@ -178,6 +233,17 @@ const Achievements = () => {
                 These hackathons weren&apos;t just competitions—they were high-speed environments to test how I think, build,
                 and lead.
               </p>
+              <div className="pt-1">
+                <a
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Linkedin className="h-3.5 w-3.5" />
+                  <span>See more on LinkedIn</span>
+                </a>
+              </div>
             </article>
             <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
               <img
