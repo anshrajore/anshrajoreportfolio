@@ -96,7 +96,7 @@ const Achievements = () => {
               </p>
               <div className="pt-1">
                 <a
-                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_darkarcane-nationalstartupday-innovation-activity-7286257409482743808-KAhG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
@@ -140,7 +140,7 @@ const Achievements = () => {
               </p>
               <div className="pt-1">
                 <a
-                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_brics-entrepreneurship-innovation-activity-7290328046035722240-p4Ce?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
@@ -165,7 +165,7 @@ const Achievements = () => {
               </p>
               <div className="pt-1">
                 <a
-                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_istandwithanshrajore-dreambig-innovation-activity-7370777913807409152-9MYF?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
+                  href="https://www.linkedin.com/posts/ansh-rajore-98a7b629b_hackprix2025-teamdarkarcane-innovationinmotion-activity-7340278891636260864-OhLY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEiOLPoBFXwn0OrqECytsL_zdOyxKmHgZmo"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
