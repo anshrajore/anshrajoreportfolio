@@ -1,0 +1,216 @@
+import { useEffect } from "react";
+import recap1 from "@/assets/recap-1.png";
+import recap2 from "@/assets/recap-2.png";
+import recap3 from "@/assets/recap-3.png";
+import recap4 from "@/assets/recap-4.png";
+import recap5 from "@/assets/recap-5.png";
+import recap6 from "@/assets/recap-6.png";
+
+const Achievements = () => {
+  useEffect(() => {
+    document.title = "Ansh Rajore | Achievements & 2025 Recap";
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <header className="border-b border-border/60 bg-background/80 backdrop-blur">
+        <div className="container flex items-center justify-between py-4">
+          <a href="/" className="text-sm font-semibold tracking-tight">
+            Ansh Rajore
+          </a>
+          <nav className="flex items-center gap-6 text-xs font-medium uppercase tracking-[0.25em] text-muted-foreground">
+            <a href="/" className="transition-colors hover:text-foreground">
+              Home
+            </a>
+            <span className="text-[0.65rem] text-muted-foreground">Achievements</span>
+          </nav>
+        </div>
+      </header>
+
+      <main className="container space-y-12 py-10 md:py-16">
+        <section
+          aria-labelledby="achievements-hero-heading"
+          className="mx-auto max-w-3xl space-y-4 text-center"
+        >
+          <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">2025 Recap</p>
+          <h1
+            id="achievements-hero-heading"
+            className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
+          >
+            A year of building, leading, and learning in public
+          </h1>
+          <p className="text-sm text-muted-foreground sm:text-base">
+            A visual logbook of the stages, hackathons, and communities that shaped my thinking as an engineer and
+            founder.
+          </p>
+        </section>
+
+        <section aria-label="Highlights from 2025" className="space-y-10">
+          <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center">
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+              <img
+                src={recap1}
+                alt="Organising SunHacks, a large GenAI hackathon with record participation"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">
+                World&apos;s Largest GenAI Hackathon – SUNHACKS
+              </h2>
+              <p className="text-sm text-muted-foreground">
+                Orchestrated end-to-end operations, from partnerships and logistics to experience design, for a
+                record-breaking GenAI hackathon. The real win wasn&apos;t the scale—it was building a space where hundreds of
+                builders could experiment without fear.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                Learned how to keep energy high, communication clear, and teams calm when things don&apos;t go to plan.
+              </p>
+            </article>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">
+                Representing Dark Arcane at National Startup Day
+              </h2>
+              <p className="text-sm text-muted-foreground">
+                Shared our vision on a national stage, interacting with founders, policymakers, and ecosystem leaders.
+                It was a crash course in storytelling—compressing complex product thinking into a narrative people can
+                instantly connect with.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                Walking off that stage meant more than a talk; it meant owning the responsibility to build for scale.
+              </p>
+            </article>
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+              <img
+                src={recap2}
+                alt="Speaking and representing Dark Arcane on stage during National Startup Day 2025"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] md:items-center">
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+              <img
+                src={recap3}
+                alt="Presenting and networking at a BRICS entrepreneurship platform"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">
+                Pitching on a BRICS platform
+              </h2>
+              <p className="text-sm text-muted-foreground">
+                Took the stage at a national-level BRICS forum to talk about responsible, scalable technology. It
+                reinforced one belief: when your vision is clear and your intent is honest, your voice deserves to be
+                heard globally.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                This experience sharpened how I think about impact, policy, and building products that outlive hype
+                cycles.
+              </p>
+            </article>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">Leading through chaos – TechUdaan</h2>
+              <p className="text-sm text-muted-foreground">
+                2025 began with a real leadership stress test: organising TechUdaan when an unexpected bee attack
+                disrupted the event. We chose calm execution over panic, prioritising safety while still shipping a
+                meaningful experience.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                Moments like this teach more than any playbook—leadership shows up when things stop going to plan.
+              </p>
+            </article>
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+              <img
+                src={recap4}
+                alt="TechUdaan event team photos and press coverage after overcoming unexpected challenges"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-center">
+            <figure className="overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md">
+              <img
+                src={recap5}
+                alt="Winning Smart Axis My India hackathon with a large cheque and event badge"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+            <article className="space-y-3 rounded-3xl bg-background/80 p-5 shadow-md">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">
+                Smart Axis My India – 1st Runner Up
+              </h2>
+              <p className="text-sm text-muted-foreground">
+                From idea to execution, this hackathon validated our ability to solve real problems under pressure.
+                Long nights of prototyping, refining user flows, and aligning on a crisp narrative paid off in front of
+                judges and users.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                It strengthened my belief that speed and quality can co-exist when the team shares the same intent.
+              </p>
+            </article>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center">
+            <article className="order-2 space-y-3 rounded-3xl bg-background/80 p-5 shadow-md md:order-1">
+              <h2 className="text-base font-semibold tracking-tight md:text-lg">
+                Hackprix National – 1st Runner Up
+              </h2>
+              <p className="text-sm text-muted-foreground">
+                Competing with top minds from across the country taught me that consistency beats luck. Every round
+                demanded sharper problem framing, clearer communication, and tighter execution.
+              </p>
+              <p className="text-sm text-muted-foreground">
+                These hackathons weren&apos;t just competitions—they were high-speed environments to test how I think, build,
+                and lead.
+              </p>
+            </article>
+            <figure className="order-1 overflow-hidden rounded-3xl border border-border/70 bg-background/80 shadow-md md:order-2">
+              <img
+                src={recap6}
+                alt="Receiving Hackprix national hackathon prize and standing beside event banner"
+                loading="lazy"
+                className="h-full w-full object-cover"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="achievements-outro-heading"
+          className="mx-auto max-w-3xl space-y-4 border-t border-border/60 pt-10 text-center"
+        >
+          <h2 id="achievements-outro-heading" className="text-lg font-semibold tracking-tight md:text-xl">
+            More than trophies
+          </h2>
+          <p className="text-sm text-muted-foreground sm:text-base">
+            Every stage, panel, and hackathon here shaped how I build today—calm under pressure, obsessed with
+            execution, and always anchored in real-world impact.
+          </p>
+          <a
+            href="/#contact"
+            className="inline-flex items-center justify-center rounded-full border border-border/70 bg-background/80 px-5 py-2 text-sm font-medium text-foreground shadow-sm transition-colors hover:border-primary/60 hover:text-primary"
+          >
+            Back to portfolio
+          </a>
+        </section>
+      </main>
+    </div>
+  );
+};
+
+export default Achievements;
