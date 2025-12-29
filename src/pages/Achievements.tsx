@@ -36,7 +36,7 @@ const Achievements = () => {
           <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">2025 Recap</p>
           <h1
             id="achievements-hero-heading"
-            className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
+            className="font-cursive text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
           >
             A year of building, leading, and learning in public
           </h1>
