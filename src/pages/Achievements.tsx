@@ -36,9 +36,12 @@ const Achievements = () => {
           <p className="text-xs font-medium uppercase tracking-[0.35em] text-muted-foreground">2025 Recap</p>
           <h1
             id="achievements-hero-heading"
-            className="font-cursive text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
+            className="text-balance text-3xl font-semibold tracking-tight sm:text-4xl md:text-5xl"
           >
-            A year of building, leading, and learning in public
+            <span className="font-cursive block text-4xl sm:text-5xl md:text-6xl">A year of building</span>
+            <span className="mt-1 block text-sm font-normal uppercase tracking-[0.35em] text-muted-foreground">
+              leading, learning &amp; building in public
+            </span>
           </h1>
           <p className="text-sm text-muted-foreground sm:text-base">
             A visual logbook of the stages, hackathons, and communities that shaped my thinking as an engineer and
